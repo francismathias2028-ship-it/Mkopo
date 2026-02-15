@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f4f6fb;
+  color: #222;
+  text-align: center;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(135deg, #1e7f43, #28a745);
+  color: white;
+  padding: 40px 20px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  margin: -30px auto 20px;
+  width: 90%;
+  max-width: 400px;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.1);
+}
+
+.amount {
+  font-size: 26px;
+  margin: 15px 0;
+  font-weight: bold;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #28a745;
+  color: white;
+  font-size: 16px;
+}
+
+/* FEATURES */
+.features {
+  padding: 20px;
+}
+
+.feature {
+  background: white;
+  margin: 10px auto;
+  padding: 14px;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+/* MODAL */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.6);
+}
+
+.modal-content {
+  background: white;
+  margin: 120px auto;
+  padding: 20px;
+  width: 90%;
+  max-width: 350px;
+  border-radius: 12px;
+}
+
+.modal input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+}
+
+.close {
+  margin-top: 10px;
+  color: red;
+}
+
+/* ANIMATIONS */
+.fade-down {
+  animation: fadeDown 0.8s ease;
+}
+
+.fade-up {
+  animation: fadeUp 0.8s ease;
+}
+
+.slide-in {
+  animation: slideIn 1s ease;
+}
+
+.zoom-in {
+  animation: zoomIn 0.4s ease;
+}
+
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.7); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}

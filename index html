@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mkopo Extra</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="fade-down">
+    <h1>Mkopo Extra</h1>
+    <p>Instant Loans to M-Pesa</p>
+  </header>
+
+  <!-- LOAN CARD -->
+  <section class="card fade-up">
+    <h2>Loan Amount</h2>
+
+    <input type="range" min="1000" max="60000" step="500" id="amount">
+    <div class="amount">KES <span id="amountValue">1000</span></div>
+
+    <button onclick="openForm()">Apply Now</button>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features">
+    <div class="feature slide-in">⚡ Instant Approval</div>
+    <div class="feature slide-in">📱 Direct to M-Pesa</div>
+    <div class="feature slide-in">🔒 Secure & Private</div>
+  </section>
+
+  <!-- APPLICATION FORM -->
+  <div class="modal" id="modal">
+    <div class="modal-content zoom-in">
+      <h3>Loan Application</h3>
+      <input type="text" placeholder="Full Name">
+      <input type="tel" placeholder="Phone Number">
+      <button onclick="submitForm()">Submit</button>
+      <p class="close" onclick="closeForm()">Cancel</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
